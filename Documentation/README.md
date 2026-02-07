@@ -26,7 +26,7 @@ Easily bundle your prefabs with all dependencies for Asset Store or sharing.
 
 ## Requirements
 
-- Unity 2021.3 or later
+- Unity 6 LTS or later
 
 ## Version History
 
